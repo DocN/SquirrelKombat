@@ -1,0 +1,7 @@
+*.exe
+*.dll
+*.pdb
+Preferences.bin
+error.log
+check.png
+CheckData/

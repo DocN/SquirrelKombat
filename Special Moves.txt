@@ -1,0 +1,82 @@
+Squirrel Kombat "Special Moves"
+
+Ke y
+< Walk Back
+> Walk Forward
+p Punch
+k Kick
+u Uppercut
+s Spin Kick
+^ Jump
+
+Ed
+Machine Gun Nuts-<<<>u
+Tri Ball->>pp
+Atomic Scatter-<p>k>
+Teleport-pkpu
+
+Speedy
+Speed By-<>p
+Hit and Run-<<>k
+Scorch-<u<>k
+Fire Ball-<<>>s
+
+Ice
+Ice Blast->>pu
+Ice Fist-<<>k
+Ice Column-pku
+Sneak Attack-ps^
+
+Invisible
+Toggle Visiblity-<^<>p
+Boxing Glove-<<>>u
+Fire Ball-<<>>p
+Ice Ball-<<>>k
+
+Ninja
+Chain Grab-<<<>u
+Random Teleport-<pkkp
+Ninja Stars->>>k>
+Decoy->>ppk
+
+Mech
+Power Fist-<<>>u
+Electric Blast-<<<>s
+Scatter Bomb->>p^
+Missile-<>>k
+
+Kathy
+Sonic Scream-<kk>
+Tri-Heart Stasis->>p>k
+Heart Bomb-<<upk
+Flower Power->>s>
+
+George
+Drive By-<>pku
+Paralyzing Fart-supk>
+Cane Throw-<>kp
+False Teeth-<<p<>
+
+Philbert
+Pie-<<>u
+Earthquake-pp>>u
+Stomach-pk>>
+Chew 'em up and Spit 'em out-p<<>p
+
+Super Squirrel
+Fly-p<>k^
+Chase-pppu>
+Laser Eye Beam->>>k
+Phone Booth-<k>ku
+
+Corpse
+Life Drain-<<>>p
+Body Explode-u<>p^
+Dark Beam-<<>k
+Summon Bats-<ps>k
+
+Military Muskrat
+Proximity Mine-p<k>u
+Grenade Attack->>us
+Air Strike-<<pk>
+Chaser Missile-s<<^>

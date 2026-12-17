@@ -1,0 +1,186 @@
+0x6340	1	S E S Space	3,4,3,5
+0x63c8	1	A A D Space	0,0,2,5
+0x63f4	1	D D A Space	2,2,0,5
+0x6464	1	A S D E D	0,3,2,4,2
+0x648c	1	D S A E A	2,3,0,4,0
+0x6510	1	D D S S	2,2,3,3
+0x6538	1	A A S S	0,0,3,3
+0x65dc	1	A D S	0,2,3
+0x6604	1	D A S	2,0,3
+0x66b8	1	A A D E	0,0,2,4
+0x66e0	1	D D A E	2,2,0,4
+0x6794	1	A Space A D E	0,5,0,2,4
+0x67bc	1	D Space D A E	2,5,2,0,4
+0x6874	1	A A D D Q	0,0,2,2,6
+0x689c	1	D D A A Q	2,2,0,0,6
+0x697c	1	D D S Space	2,2,3,5
+0x69a4	1	A A S Space	0,0,3,5
+0x6a2c	1	A A D E	0,0,2,4
+0x6a54	1	D D A E	2,2,0,4
+0x6adc	1	S E Space	3,4,5
+0x6b7c	1	S Q W	3,6,1
+0x6c1c	1	A W A D S	0,1,0,2,3
+0x6c44	1	D W D A S	2,1,2,0,3
+0x6cb0	1	A A D D Space	0,0,2,2,5
+0x6cd8	1	D D A A Space	2,2,0,0,5
+0x6d5c	1	A A D D S	0,0,2,2,3
+0x6d84	1	D D A A S	2,2,0,0,3
+0x6e08	1	A A D D E	0,0,2,2,4
+0x6e30	1	D D A A E	2,2,0,0,4
+0x6ecc	1	A A A D Space	0,0,0,2,5
+0x6ef4	1	D D D A Space	2,2,2,0,5
+0x6fac	1	A S E E S	0,3,4,4,3
+0x6fd4	1	D S E E S	2,3,4,4,3
+0x708c	1	A A A E A	0,0,0,4,0
+0x70b8	1	D D D E D	2,2,2,4,2
+0x7140	1	S S E A A	3,3,4,0,0
+0x7168	1	S S E D D	3,3,4,2,2
+0x7244	1	A A D D Space	0,0,2,2,5
+0x726c	1	D D A A Space	2,2,0,0,5
+0x732c	1	A A A D Q	0,0,0,2,6
+0x7354	1	D D D A Q	2,2,2,0,6
+0x7418	1	A A S W	0,0,3,1
+0x7444	1	D D S W	2,2,3,1
+0x7508	1	A D D E	0,2,2,4
+0x7534	1	D A A E	2,0,0,4
+0x760c	1	A E E D	0,4,4,2
+0x7634	1	D E E A	2,4,4,0
+0x76b8	1	D D S D E	2,2,3,2,4
+0x76e0	1	A A S A E	0,0,3,0,4
+0x7764	1	D D Space S E	2,2,5,3,4
+0x778c	1	A A Space S E	0,0,5,3,4
+0x77fc	1	D D Q E	2,2,6,4
+0x7824	1	A A Q E	0,0,6,4
+0x78bc	1	A D S E Space	0,2,3,4,5
+0x78e4	1	D A S E Space	2,0,3,4,5
+0x7954	1	Q Space S E D	6,5,3,4,2
+0x797c	1	Q Space S E A	6,5,3,4,0
+0x7a40	1	A D E S	0,2,4,3
+0x7a6c	1	D A E S	2,0,4,3
+0x7af4	1	D D S D A	2,2,3,2,0
+0x7b20	1	A A S A D	0,0,3,0,2
+0x7ba4	1	A A D Space	0,0,2,5
+0x7bcc	1	D D A Space	2,2,0,5
+0x7c50	1	S S D D Space	3,3,2,2,5
+0x7c78	1	S S A A Space	3,3,0,0,5
+0x7d00	1	S E D D	3,4,2,2
+0x7d28	1	S E A A	3,4,0,0
+0x7d94	1	S D D A S	3,2,2,0,3
+0x7dbc	1	S A A D S	3,0,0,2,3
+0x7e50	1	S A D E W	3,0,2,4,1
+0x7e78	1	S D A E W	3,2,0,4,1
+0x7ed0	1	D S S S Space	2,3,3,3,5
+0x7ef8	1	A S S S Space	0,3,3,3,5
+0x7f64	1	A A A E	0,0,0,4
+0x7f90	1	D D D E	2,2,2,4
+0x803c	1	A E D E Space	0,4,2,4,5
+0x8064	1	D E A E Space	2,4,0,4,5
+0x80d8	1	A A D D S	0,0,2,2,3
+0x8100	1	D D A A S	2,2,0,0,3
+0x8184	1	Space A D S W	5,0,2,3,1
+0x81ac	1	Space D A S W	5,2,0,3,1
+0x8218	1	A A D E	0,0,2,4
+0x8240	1	D D A E	2,2,0,4
+0x82c4	1	A S Q D E	0,3,6,2,4
+0x82ec	1	D S Q A E	2,3,6,0,4
+0x836c	1	S A E D	3,0,4,2
+0x8394	1	S D E A	3,2,4,0
+0x8404	1	D D Space Q	2,2,5,6
+0x842c	1	A A Space Q	0,0,5,6
+0x84b0	1	A A S E D	0,0,3,4,2
+0x84d8	1	D D S E A	2,2,3,4,0
+0x8530	1	Q A A W D	6,0,0,1,2
+0x8558	1	Q D D W A	6,2,2,1,0
+0x8630	2	S E S Space	3,4,3,5
+0x869c	2	A A D Space	0,0,2,5
+0x86c4	2	D D A Space	2,2,0,5
+0x874c	2	A S D E D	0,3,2,4,2
+0x8774	2	D S A E A	2,3,0,4,0
+0x87fc	2	D D S S	2,2,3,3
+0x8828	2	A A S S	0,0,3,3
+0x88c4	2	A D S	0,2,3
+0x88ec	2	D A S	2,0,3
+0x89a4	2	A A D E	0,0,2,4
+0x89d0	2	D D A E	2,2,0,4
+0x8a84	2	A Space A D E	0,5,0,2,4
+0x8aac	2	D Space D A E	2,5,2,0,4
+0x8b68	2	A A D D Q	0,0,2,2,6
+0x8b90	2	D D A A Q	2,2,0,0,6
+0x8c28	2	D D S Space	2,2,3,5
+0x8c50	2	A A S Space	0,0,3,5
+0x8ce0	2	A A D E	0,0,2,4
+0x8d08	2	D D A E	2,2,0,4
+0x8d98	2	S E Space	3,4,5
+0x8e38	2	S Q W	3,6,1
+0x8ed4	2	A W A D S	0,1,0,2,3
+0x8f00	2	D W D A S	2,1,2,0,3
+0x8f6c	2	A A D D Space	0,0,2,2,5
+0x8f94	2	D D A A Space	2,2,0,0,5
+0x9018	2	A A D D S	0,0,2,2,3
+0x9040	2	D D A A S	2,2,0,0,3
+0x90c4	2	A A D D E	0,0,2,2,4
+0x90ec	2	D D A A E	2,2,0,0,4
+0x9188	2	A A A D Space	0,0,0,2,5
+0x91b0	2	D D D A Space	2,2,2,0,5
+0x9260	2	A S E E S	0,3,4,4,3
+0x9288	2	D S E E S	2,3,4,4,3
+0x9340	2	A A A E A	0,0,0,4,0
+0x9368	2	D D D E D	2,2,2,4,2
+0x93ec	2	S S E A A	3,3,4,0,0
+0x9414	2	S S E D D	3,3,4,2,2
+0x94f4	2	A A D D Space	0,0,2,2,5
+0x951c	2	D D A A Space	2,2,0,0,5
+0x95dc	2	A A A D Q	0,0,0,2,6
+0x9604	2	D D D A Q	2,2,2,0,6
+0x96c4	2	A A S W	0,0,3,1
+0x96ec	2	D D S W	2,2,3,1
+0x97ac	2	A D D E	0,2,2,4
+0x97d4	2	D A A E	2,0,0,4
+0x98ac	2	A E E D	0,4,4,2
+0x98d4	2	D E E A	2,4,4,0
+0x995c	2	D D S D E	2,2,3,2,4
+0x9984	2	A A S A E	0,0,3,0,4
+0x9a08	2	D D Space S E	2,2,5,3,4
+0x9a30	2	A A Space S E	0,0,5,3,4
+0x9aa0	2	D D Q E	2,2,6,4
+0x9ac8	2	A A Q E	0,0,6,4
+0x9b60	2	A D S E Space	0,2,3,4,5
+0x9b88	2	D A S E Space	2,0,3,4,5
+0x9bf8	2	Q Space S E D	6,5,3,4,2
+0x9c24	2	Q Space S E A	6,5,3,4,0
+0x9ce8	2	A D E S	0,2,4,3
+0x9d10	2	D A E S	2,0,4,3
+0x9d94	2	D D S D A	2,2,3,2,0
+0x9dbc	2	A A S A D	0,0,3,0,2
+0x9e40	2	A A D Space	0,0,2,5
+0x9e68	2	D D A Space	2,2,0,5
+0x9ef4	2	S S D D Space	3,3,2,2,5
+0x9f1c	2	S S A A Space	3,3,0,0,5
+0x9fa4	2	S E D D	3,4,2,2
+0x9fcc	2	S E A A	3,4,0,0
+0xa03c	2	S D D A S	3,2,2,0,3
+0xa068	2	S A A D S	3,0,0,2,3
+0xa0fc	2	S A D E W	3,0,2,4,1
+0xa124	2	S D A E W	3,2,0,4,1
+0xa184	2	D S S S Space	2,3,3,3,5
+0xa1ac	2	A S S S Space	0,3,3,3,5
+0xa218	2	A A A E	0,0,0,4
+0xa240	2	D D D E	2,2,2,4
+0xa2e8	2	A E D E Space	0,4,2,4,5
+0xa310	2	D E A E Space	2,4,0,4,5
+0xa37c	2	A A D D S	0,0,2,2,3
+0xa3a4	2	D D A A S	2,2,0,0,3
+0xa428	2	Space A D S W	5,0,2,3,1
+0xa450	2	Space D A S W	5,2,0,3,1
+0xa4c0	2	A A D E	0,0,2,4
+0xa4e8	2	D D A E	2,2,0,4
+0xa56c	2	A S Q D E	0,3,6,2,4
+0xa594	2	D S Q A E	2,3,6,0,4
+0xa610	2	S A E D	3,0,4,2
+0xa63c	2	S D E A	3,2,4,0
+0xa6b0	2	D D Space Q	2,2,5,6
+0xa6d8	2	A A Space Q	0,0,5,6
+0xa764	2	A A S E D	0,0,3,4,2
+0xa78c	2	D D S E A	2,2,3,4,0
+0xa7e4	2	Q A A W D	6,0,0,1,2
+0xa80c	2	Q D D W A	6,2,2,1,0
